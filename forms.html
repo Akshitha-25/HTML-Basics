@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>My Webpage</title>
+</head>
+<body>
+<h3>Forms in html</h3>   
+<form method="POST" action="secondwebpage.html">
+    <fieldset>
+       <legend>Enter your Details</legend> 
+    Email: <input type="email" placeholder="email" name="email"/><br/>
+    Password: <input type="password" placeholder="password" name="password"/><br/>
+    Enter your description:<br/>
+    <textarea rows="3" cols="25">
+    </textarea><br/>
+    <label for="gender">Gender:</label><br/>
+    <input type="radio" id="gender" name="gender" value="male"/>Male
+    <input type="radio" id="gender" name="gender" value="female"/>Female<br/>
+    <input type="submit" value="submit"/><br/>
+    <p>Which programming languages should you know?</p>
+    <select name="dropdown">
+       <option value="C language">C language</option>
+       <option value="C++">C++</option>
+       <option value="java">java</option>
+       <option value="python" selected>python</option>
+    </select><br/>
+    <p>Which is your favourite subject?</p>
+    <input type="checkbox" name="maths" value="on"/>Maths<br/>
+    <input type="checkbox" name="science" value="on"/>science<br/>
+    <input type="checkbox" name="social" value="on"/>social<br/>
+    <input type="checkbox" name="Telugu" value="on"/>Telugu<br/>
+    <p>Upload image</p>
+    <input type="file" name="fileupload" accept="image/*"/><br/>
+    <input type="button" name="pet" value="pet"/><br/>
+    <p>Name:</p>
+    <input type="text" name="firstname" placeholder="Enter your name"/><br/>
+    <p>Age:</p>
+    <input type="number" name="age" placeholder="Enter your age"/><br/>
+    <a href="secondwebpage.html"><input type="button" name="submit" value="submit"/></a><br/>
+</fieldset>
+</form> 
+</body>
+</html>

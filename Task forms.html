@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend align="center"><mark>Rishi Registration Form</mark></legend>
+        <label for="cn">Enter your College Name :</label>
+        <input id="cn" type="text" value="RITW" disabled>
+        <br><br>
+        <label for="fn">First Name :<span style="color:blueviolet;">*</span></label>
+        <input id="fn" type="text" placeholder="enter your name" required>
+        <br><br>
+        <label for="ln">Last Name :</label>
+        <input id="ln" type="text" placeholder="enter surname" required>
+        <br><br>
+        <label for="g">Select Gender :</label>
+        <input id="g" type="radio" value="Female" name="gender">Female
+        <input type="radio" id="g" valuee="Male" name="gender">Male
+        <input type="radio" id="g" valuee="Male" name="gender">Others
+        <br><br>
+        <label for="dob">Date of Birth :</label>
+        <input type="date" id="dob">
+        <br><br>
+        <label for="my">month & year of passout :</label>
+        <input type="month" id="my">
+        <br><br>
+        <label for="w">select week :</label>
+        <input type="week" id="w">
+        <br><br>
+        <label for="mail">Enter email id :</label>
+        <input type="email" id="mail">
+        <br><br>
+        <label for="pass">Enter password :</label>
+        <input type="password" id="pass">
+        <br><br>
+        <label for="mn">Enter mobilenumber :</label>
+        <input type="tel" id="mn" pattern="[0-9]{10}">
+        <br><br>
+        <label for="percentage">Enter btech percentage :</label>
+        <input type="number" id="percentage" min="65" max="100" step="0.5">
+        <br><br>
+        <label for="skills">Technical Skils</label>
+        <input type="checkbox" id="skills" value="HTML5&CSS3">HTML5&CSS3
+        <input type="checkbox" id="skills" value="js">JAVASCRIPT
+        <input type="checkbox" id="skills" value="python">Python
+        <input type="checkbox" id="skills" value="C language">C language
+        <input type="checkbox" id="skills" value="C++">C++
+        <input type="checkbox" id="skills" value="java">JAVA
+        <br><br>
+        <label for="timeslot">Timeslot for interview</label>
+        <input type="time" id="timeslot">
+        <br><br>
+        <label for="datetimeslot">Date & Timeslot for interview:</label>
+        <input type="datetime-local" id="datetimeslot">
+        <br><br>
+        <label for="certificate">upload btech certificate :</label>
+        <input type="file" id="certificate" accept="image/*">
+        <br><br>
+        <label for="branch">Select Branch</label>
+        <select id="branch">
+        <option values="CSE">CSE</option>
+        <option values="ECE">ECE</option>
+        <option values="IT">IT</option>
+        </select>
+        <br><br>
+        <label for="address">Enter your address :</label>
+        <br>
+        <textarea id="address" rows="5" cols="10"></textarea>
+        <br><br>
+        <label for="c">select color :</label>
+        <input type="color" id="c">
+        <center>
+        <input type="submit">
+        <button type="reset">Reset</button>
+    </center>
+     </fieldset>
+    </form>
+</body>
+</html>
